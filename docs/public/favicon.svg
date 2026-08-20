@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <!-- simplified fnox mark for small sizes: full-bleed fox + keyhole, no ring/eyes -->
-  <circle cx="100" cy="100" r="98" fill="#0a0e1a"/>
-  <path fill="#d4af37" fill-rule="evenodd" d="
-    M36,26
-    L80,52
-    L120,52
-    L164,26
-    L158,102
-    L100,180
-    L42,102
-    Z
-    M87,101
-    A19,19 0 1 1 113,101
-    L118,144
-    L82,144
-    Z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#0a0e1a"/><path fill="#d4af37" fill-rule="evenodd" d="M36,26 L80,52 L120,52 L164,26 L158,102 L100,180 L42,102 Z M87,101 A19,19 0 1 1 113,101 L118,144 L82,144 Z"/></svg>
